@@ -97,6 +97,26 @@ Districts were classified into four intervention categories:
 
 This framework transformed descriptive operational data into a district prioritization system capable of identifying regions where operational attention would have the greatest impact.
 
+## Power BI Analytics Solution
+The analytical frameworks developed in this project were translated into an interactive Power BI solution to bridge the gap between data analysis and actionable decision-making.
+
+Rather than serving as a reporting layer for operational metrics, the dashboards were designed to uncover hidden patterns in UIDAI activity, evaluate the relationship between operational volume and service coverage, and identify districts requiring targeted intervention.
+
+The solution is structured around two complementary analytical perspectives:
+
+1. Strategic Monitoring – providing a national and state-level view of Enrollment, Biometric, and Demographic activities to assess operational concentration, alignment, and temporal trends.
+   
+2. Risk-Based Prioritization – leveraging the Child Biometric Gap Index (CBGI) and District Risk Framework to identify districts where child biometric participation remains disproportionately low relative to operational activity.
+
+The reporting architecture consists of two interconnected dashboards:
+
+* UIDAI Operational Insight Analysis – delivers a consolidated view of UIDAI operations, enabling stakeholders to evaluate performance patterns, regional disparities, and activity trends across the country.
+  
+* Biometric Risk Dashboard – transforms analytical outputs into a district-level prioritization framework, highlighting areas where intervention is likely to generate the greatest impact on child biometric coverage.
+
+Together, these dashboards move beyond descriptive reporting and provide a scalable decision-support system for monitoring operational effectiveness, assessing coverage gaps, and guiding data-driven intervention strategies.
+
+
 
 
 
