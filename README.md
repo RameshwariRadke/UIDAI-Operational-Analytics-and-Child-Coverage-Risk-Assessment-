@@ -35,5 +35,69 @@ Key preprocessing activities included:
 ## Data Model
 <img width="1919" height="1021" alt="image" src="https://github.com/user-attachments/assets/58329176-c904-473a-bd8c-5a0bcdd1ee2a" />
 
+A dimensional data model was designed to integrate Enrollment, Biometric, Demographic, Risk Assessment, and CBGI datasets into a unified analytical layer.
+The model follows a star-schema approach using shared Date and Geography dimensions, enabling consistent filtering and cross-functional analysis across multiple operational datasets. Geographic keys were engineered to establish relationships between state and district-level records, while a dedicated Date dimension supported temporal analysis and trend monitoring.This modeling approach enabled the development of custom analytical frameworks such as the Child Biometric Gap Index (CBGI), district risk assessment, monthly growth analysis, and district prioritization while maintaining scalable dashboard performance.
+
+## Analytical Framework
+To move beyond traditional activity-based reporting, the project was structured around three analytical layers. Each layer was designed to progressively move from operational monitoring to coverage-gap identification and finally district-level intervention prioritization.
+
+### 1. District Operational Risk Framework
+
+A district-level operational risk framework was developed to prioritize intervention efforts using five risk indicators:
+
+#### R1 – July Spike Exposure
+Measures dependence on the July 2025 biometric activity surge. Higher dependence indicates greater operational risk.
+
+#### R2 – Growth Volatility
+Measures instability in month-on-month biometric update growth. Higher fluctuations receive higher risk scores.
+
+#### R3 – District Concentration Risk
+Measures the concentration of operational activity within a district. Higher concentration indicates greater risk.
+
+#### R4 – Absolute Load Pressure
+Measures operational workload based on biometric update volumes. Higher workloads receive higher risk scores.
+
+#### R5 – Adult Skew Indicator
+Measures the imbalance between adult update activity and child biometric participation. Higher adult dominance indicates greater child coverage risk.
+
+The five indicators were combined into a composite operational risk score and integrated with the Child Biometric Gap Index (CBGI) to classify districts into Critical, High, Moderate, and Low priority categories. This framework enabled systematic identification of districts requiring operational attention and targeted intervention.
+
+### 2. Child Biometric Gap Index (CBGI)
+
+While operational activity could be measured using update volumes, there was no direct mechanism to evaluate whether child biometric participation was keeping pace with enrollment activity.
+
+To address this limitation, the Child Biometric Gap Index (CBGI) was developed.
+
+CBGI measures the relative gap between child biometric activity and enrollment activity, enabling districts to be compared on a common scale.
+
+The framework was designed to:
+
+* Identify districts with weak child biometric participation
+* Quantify child coverage gaps
+* Rank districts based on coverage severity
+* Support evidence-based intervention planning
+
+Higher CBGI values indicate larger child coverage gaps and greater operational concern.
+
+### 3. District Risk Prioritization Framework
+
+Identifying coverage gaps alone was insufficient for prioritizing intervention efforts. To support decision-making, a district-level risk framework was developed by combining operational indicators with Child Biometric Gap Index (CBGI) scores.
+
+The framework evaluated districts based on:
+* Child biometric coverage gaps
+* Operational update intensity
+* Monthly activity behavior
+* Growth and performance indicators
+
+Districts were classified into four intervention categories:
+* Critical
+* High
+* Moderate
+* Low
+
+This framework transformed descriptive operational data into a district prioritization system capable of identifying regions where operational attention would have the greatest impact.
+
+
+
 
 
