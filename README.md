@@ -10,3 +10,26 @@ To solve this problem, We developed a Child Biometric Gap Index (CBGI) and a dis
 ## Problem Statement
 
 High UIDAI activity does not necessarily indicate effective service coverage. The challenge was to identify districts where child biometric participation lagged despite strong enrollment and update activity, and prioritize them for intervention.
+
+## Dataset Source
+
+The analysis was performed using publicly available UIDAI operational datasets obtained from the UIDAI Open Data Platform.
+
+Datasets Used:
+- Enrollment Activity Dataset
+- Biometric Update Dataset
+- Demographic Update Dataset
+
+## Data Cleaning & Preprocessing
+
+The project involved integrating multiple UIDAI operational datasets covering Enrollment, Biometric Updates, and Demographic Updates. Data preprocessing and transformation were performed using Python (Pandas) and Power BI Power Query to create a unified analytical dataset.
+
+Key preprocessing activities included:
+
+* Standardized state and district names to ensure consistent geographic mapping across datasets(For eg. Orissa,ODISHA,Odisha to odisha).
+* Cleaned and validated data by handling missing values, removing duplicates, and verifying record integrity.
+* Created common geographic keys to enable dataset integration and relationship modeling (For eg. karnataka_mysuru, odisha_puri).
+* Built monthly aggregates and derived metrics for growth analysis and district-level performance tracking.
+* Developed a star-schema data model to optimize reporting and dashboard performance.
+
+
