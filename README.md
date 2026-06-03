@@ -32,4 +32,8 @@ Key preprocessing activities included:
 * Built monthly aggregates and derived metrics for growth analysis and district-level performance tracking.
 * Developed a star-schema data model to optimize reporting and dashboard performance.
 
+## Data Model
+<img width="1919" height="1021" alt="image" src="https://github.com/user-attachments/assets/58329176-c904-473a-bd8c-5a0bcdd1ee2a" />
+
+
 
