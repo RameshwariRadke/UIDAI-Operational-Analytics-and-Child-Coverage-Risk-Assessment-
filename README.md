@@ -105,8 +105,12 @@ Rather than serving as a reporting layer for operational metrics, the dashboards
 The solution is structured around two complementary analytical perspectives:
 
 1. Strategic Monitoring – providing a national and state-level view of Enrollment, Biometric, and Demographic activities to assess operational concentration, alignment, and temporal trends.
-   
-2. Risk-Based Prioritization – leveraging the Child Biometric Gap Index (CBGI) and District Risk Framework to identify districts where child biometric participation remains disproportionately low relative to operational activity.
+
+<img width="1288" height="725" alt="Screenshot 2026-06-03 230529" src="https://github.com/user-attachments/assets/e2b5d86c-4c1a-454d-b153-52e159599dc1" />
+
+3. Risk-Based Prioritization – leveraging the Child Biometric Gap Index (CBGI) and District Risk Framework to identify districts where child biometric participation remains disproportionately low relative to operational activity.
+
+<img width="1313" height="733" alt="Screenshot 2026-06-03 233102" src="https://github.com/user-attachments/assets/0d524639-93c3-477d-89d1-e878e6e1b298" />
 
 The reporting architecture consists of two interconnected dashboards:
 
