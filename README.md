@@ -33,7 +33,9 @@ Key preprocessing activities included:
 * Developed a star-schema data model to optimize reporting and dashboard performance.
 
 ## Data Model
+
 <img width="1919" height="1021" alt="image" src="https://github.com/user-attachments/assets/58329176-c904-473a-bd8c-5a0bcdd1ee2a" />
+
 
 A dimensional data model was designed to integrate Enrollment, Biometric, Demographic, Risk Assessment, and CBGI datasets into a unified analytical layer.
 The model follows a star-schema approach using shared Date and Geography dimensions, enabling consistent filtering and cross-functional analysis across multiple operational datasets. Geographic keys were engineered to establish relationships between state and district-level records, while a dedicated Date dimension supported temporal analysis and trend monitoring.This modeling approach enabled the development of custom analytical frameworks such as the Child Biometric Gap Index (CBGI), district risk assessment, monthly growth analysis, and district prioritization while maintaining scalable dashboard performance.
@@ -104,21 +106,23 @@ Rather than serving as a reporting layer for operational metrics, the dashboards
 
 The solution is structured around two complementary analytical perspectives:
 
-1. Strategic Monitoring – providing a national and state-level view of Enrollment, Biometric, and Demographic activities to assess operational concentration, alignment, and temporal trends.
-
 <img width="1288" height="725" alt="Screenshot 2026-06-03 230529" src="https://github.com/user-attachments/assets/e2b5d86c-4c1a-454d-b153-52e159599dc1" />
 
-3. Risk-Based Prioritization – leveraging the Child Biometric Gap Index (CBGI) and District Risk Framework to identify districts where child biometric participation remains disproportionately low relative to operational activity.
+The UIDAI Operational Insight Analysis Dashboard provides a national-level view of UIDAI operations by integrating Enrollment, Biometric, and Demographic activities into a single analytical framework. The dashboard was developed to investigate whether operational activity is uniformly distributed across states and whether enrollment activity is effectively supported by subsequent biometric and demographic updates.
+
+Through state-level comparisons, operational alignment analysis, and temporal trend monitoring, the dashboard reveals regional disparities, activity concentration patterns, and differences in lifecycle engagement across UIDAI services. The analysis demonstrates that national operational trends are heavily influenced by a limited number of high-volume states and that strong enrollment performance does not always correspond to equally strong update activity.
 
 <img width="1313" height="733" alt="Screenshot 2026-06-03 233102" src="https://github.com/user-attachments/assets/0d524639-93c3-477d-89d1-e878e6e1b298" />
+
+The Biometric Risk Dashboard extends the analysis from operational monitoring to intervention prioritization. Built around the Child Biometric Gap Index (CBGI) and the District Operational Risk Framework, the dashboard focuses on identifying districts where child biometric participation remains weak despite significant operational activity.
+
+The dashboard combines district-level risk indicators, coverage-gap assessment, geographic risk mapping, and prioritization analysis to uncover hidden child coverage deficiencies. By integrating operational risk scores with child biometric coverage metrics, the solution enables systematic identification of high-risk districts and supports evidence-based intervention planning.
 
 The reporting architecture consists of two interconnected dashboards:
 
 * UIDAI Operational Insight Analysis – delivers a consolidated view of UIDAI operations, enabling stakeholders to evaluate performance patterns, regional disparities, and activity trends across the country.
   
 * Biometric Risk Dashboard – transforms analytical outputs into a district-level prioritization framework, highlighting areas where intervention is likely to generate the greatest impact on child biometric coverage.
-
-Together, these dashboards move beyond descriptive reporting and provide a scalable decision-support system for monitoring operational effectiveness, assessing coverage gaps, and guiding data-driven intervention strategies.
 
 ## Key Findings & Insights
 
