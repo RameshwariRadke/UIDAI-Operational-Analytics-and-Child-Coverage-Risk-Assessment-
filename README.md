@@ -112,7 +112,7 @@ The UIDAI Operational Insight Analysis Dashboard provides a national-level view 
 
 Through state-level comparisons, operational alignment analysis, and temporal trend monitoring, the dashboard reveals regional disparities, activity concentration patterns, and differences in lifecycle engagement across UIDAI services. The analysis demonstrates that national operational trends are heavily influenced by a limited number of high-volume states and that strong enrollment performance does not always correspond to equally strong update activity.
 
-<img width="1313" height="733" alt="Screenshot 2026-06-03 233102" src="https://github.com/user-attachments/assets/0d524639-93c3-477d-89d1-e878e6e1b298" />
+<img width="1286" height="723" alt="image" src="https://github.com/user-attachments/assets/bf43169b-e4ea-4483-86d6-dbb43c7c7d29" />
 
 The Biometric Risk Dashboard extends the analysis from operational monitoring to intervention prioritization. Built around the Child Biometric Gap Index (CBGI) and the District Operational Risk Framework, the dashboard focuses on identifying districts where child biometric participation remains weak despite significant operational activity.
 
