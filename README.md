@@ -106,13 +106,15 @@ Rather than serving as a reporting layer for operational metrics, the dashboards
 
 The solution is structured around two complementary analytical perspectives:
 
-<img width="1288" height="725" alt="Screenshot 2026-06-03 230529" src="https://github.com/user-attachments/assets/e2b5d86c-4c1a-454d-b153-52e159599dc1" />
+<img width="1163" height="651" alt="Screenshot 2026-06-06 184009" src="https://github.com/user-attachments/assets/adb1fe37-8c26-4756-8619-c80dd79e2cc3" />
+
 
 The UIDAI Operational Insight Analysis Dashboard provides a national-level view of UIDAI operations by integrating Enrollment, Biometric, and Demographic activities into a single analytical framework. The dashboard was developed to investigate whether operational activity is uniformly distributed across states and whether enrollment activity is effectively supported by subsequent biometric and demographic updates.
 
 Through state-level comparisons, operational alignment analysis, and temporal trend monitoring, the dashboard reveals regional disparities, activity concentration patterns, and differences in lifecycle engagement across UIDAI services. The analysis demonstrates that national operational trends are heavily influenced by a limited number of high-volume states and that strong enrollment performance does not always correspond to equally strong update activity.
 
-<img width="1286" height="723" alt="image" src="https://github.com/user-attachments/assets/bf43169b-e4ea-4483-86d6-dbb43c7c7d29" />
+<img width="1181" height="664" alt="Screenshot 2026-06-06 184056" src="https://github.com/user-attachments/assets/4a901018-3fbe-4bb7-aba2-57188f756419" />
+
 
 The Biometric Risk Dashboard extends the analysis from operational monitoring to intervention prioritization. Built around the Child Biometric Gap Index (CBGI) and the District Operational Risk Framework, the dashboard focuses on identifying districts where child biometric participation remains weak despite significant operational activity.
 
